@@ -1,7 +1,7 @@
 # Interface Generator — Official Releases
 
 ⬇️ Download the latest version:
-https://github.com/lvryss78/InterfaceGenerator/releases/latest
+https://github.com/Ivryss78/InterfaceGenerator/releases/latest
 
 ## What to download
 
